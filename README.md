@@ -38,7 +38,7 @@ flowchart LR
 | [04 Validation & QA](04-validation-qa/) ★ | Layered checks, reconciliation, and handling errors | ✅ Drafted |
 | [05 Reporting and Publishing](05-reporting-and-publishing/) | Monthly cycle, data readiness, refresh, publishing, runbooks | ✅ Drafted |
 | [06 Communication](06-communication/) | Stakeholder updates, presenting, handling pushback | ✅ Drafted |
-| [07 Organization](07-organization/) | Tracking work, prioritizing, documenting | ⬜ To do |
+| [07 Organization](07-organization/) | Tracking work, prioritizing, documenting | ✅ Drafted |
 | [templates/](templates/) | Reusable templates pulled out of the sections | ⬜ As needed |
 | [assets/](assets/) | Images, diagrams, theme files | ⬜ As needed |
 
@@ -55,6 +55,7 @@ flowchart LR
 | Starting the monthly cycle | [05 Reporting and Publishing](05-reporting-and-publishing/) and the [04 monthly QA checklist](04-validation-qa/) |
 | A stakeholder questions a number | [06 → "These numbers look wrong"](06-communication/) |
 | An error is found after publishing | [04 → When an error gets through](04-validation-qa/) |
+| Planning the week | [07 → Weekly routine](07-organization/) |
 | Planning what to learn next | [Role Expertise Map](role-expertise-map.md) |
 
 ---
