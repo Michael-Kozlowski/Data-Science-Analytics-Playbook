@@ -21,12 +21,12 @@ The playbook prioritizes being useful over being complete.
 
 ## How it's organized
 
-The sections follow the workflow from request to delivery, plus two foundations used throughout.
+The sections follow the workflow from request to delivery, plus foundations used throughout.
 
 ```mermaid
 flowchart LR
     A["01 Intake<br/>& Scoping ★"] --> B["02 Data<br/>Modeling"] --> C["03 Report<br/>Design ★"] --> D["04 Validation<br/>& QA ★"] --> E["05 Reporting<br/>and Publishing"]
-    F["06 Communication · 07 Organization"]
+    F["06 Communication · 07 Organization · 08 Change Impact"]
 ```
 
 | Section | What's in it | Status |
@@ -39,6 +39,7 @@ flowchart LR
 | [05 Reporting and Publishing](05-reporting-and-publishing/) | Monthly cycle, data readiness, refresh, publishing, runbooks | ✅ Drafted |
 | [06 Communication](06-communication/) | Stakeholder updates, presenting, handling pushback | ✅ Drafted |
 | [07 Organization](07-organization/) | Tracking work, prioritizing, documenting | ✅ Drafted |
+| [08 Change Impact & Communication](08-change-impact/) | Mapping who a change affects, finding challenges early, keeping people informed | ✅ Drafted |
 | [templates/](templates/) | Reusable templates pulled out of the sections | ⬜ As needed |
 | [assets/](assets/) | Images, diagrams, theme files | ⬜ As needed |
 
@@ -55,6 +56,7 @@ flowchart LR
 | Starting the monthly cycle | [05 Reporting and Publishing](05-reporting-and-publishing/) and the [04 monthly QA checklist](04-validation-qa/) |
 | A stakeholder questions a number | [06 → "These numbers look wrong"](06-communication/) |
 | An error is found after publishing | [04 → When an error gets through](04-validation-qa/) |
+| A process, data, or report change is coming | [08 Change Impact & Communication](08-change-impact/) |
 | Planning the week | [07 → Weekly routine](07-organization/) |
 | Planning what to learn next | [Role Expertise Map](role-expertise-map.md) |
 
