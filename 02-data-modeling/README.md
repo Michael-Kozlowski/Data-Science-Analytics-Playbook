@@ -14,7 +14,7 @@
 3. **Explicit measures only.** Every number in a report comes from a named DAX measure, not a dragged-in column.
 4. **One definition per metric.** If a measure exists, reuse it. If two versions are needed, name them differently and document why.
 5. **Name for the report user.** Anything visible in the field list should make sense to someone who's never seen the source system.
-6. **Leave a trail.** Future me should understand what each model does and why it changed.
+6. **Leave a trail.** Anyone opening the model later, including you, should understand what each model does and why it changed.
 
 ---
 
@@ -142,7 +142,7 @@ Pick a convention and apply it everywhere. The key is consistency, not the speci
 
 ## Model register
 
-Keep a running record of every model and Dataflow I own. Store it here or in a separate `model-register.md`.
+Keep a running record of every model and Dataflow owned. Store it here or in a separate `model-register.md`.
 
 ```markdown
 | Name | Type | Sources | Used by (reports) | Refresh schedule | Owner/contact for source | Notes |
@@ -229,4 +229,4 @@ Record meaningful model changes. It helps when numbers shift and someone asks wh
 ---
 
 ## Lessons
-<!-- One line per lesson, newest first. Format: YYYY-MM-DD — what happened → what I'll do differently -->
+<!-- One line per lesson, newest first. Format: YYYY-MM-DD — what happened → what to do differently -->

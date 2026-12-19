@@ -1,6 +1,6 @@
 # Role Expertise Map
 
-> **Purpose:** Define the areas of expertise my analytics/BI role requires, the skills and tools behind each, and where I stand today.
+> **Purpose:** Define the areas of expertise an analytics/BI role requires, the skills and tools behind each, and current proficiency in each.
 > **When to use:** Quarterly self-check, when planning what to learn next, or when prepping for a review.
 > **Last reviewed:** YYYY-MM-DD
 
@@ -42,16 +42,16 @@ flowchart TB
 
 ## How to read this page
 
-Each area includes a short definition, what "good" looks like in my role, the core skills, the tools I use, and a link to its playbook section. The self-assessment table at the bottom tracks my current and target level for each area.
+Each area includes a short definition, what "good" looks like in the role, the core skills, the tools used, and a link to its playbook section. The self-assessment table at the bottom tracks current and target level for each area.
 
 **Proficiency scale**
 
 | Level | Name | Meaning |
 |---|---|---|
-| 1 | Aware | I know what it is and when it applies, but need help to do it. |
-| 2 | Working | I can do it on routine tasks, with occasional lookups. |
-| 3 | Proficient | I do it independently and reliably, including non-routine cases. |
-| 4 | Advanced | I set the standard, troubleshoot hard cases, and can teach it. |
+| 1 | Aware | Knows what it is and when it applies, but needs help to do it. |
+| 2 | Working | Can do it on routine tasks, with occasional lookups. |
+| 3 | Proficient | Does it independently and reliably, including non-routine cases. |
+| 4 | Advanced | Sets the standard, troubleshoots hard cases, and can teach it. |
 
 ---
 
@@ -59,7 +59,7 @@ Each area includes a short definition, what "good" looks like in my role, the co
 
 **Definition:** Turning a request into a clearly defined deliverable before building anything.
 
-**What good looks like:** I can name the decision a report supports, who will use it, how "done" is defined, and whether existing models already cover it — before I open Power BI.
+**What good looks like:** The decision a report supports, who will use it, how "done" is defined, and whether existing models already cover it are all clear before Power BI is opened.
 
 **Core skills**
 - Asking "what decision will this support?" and uncovering the need behind the request
@@ -78,7 +78,7 @@ Each area includes a short definition, what "good" looks like in my role, the co
 
 **Definition:** Understanding where data comes from and building the transformation and model layers that reports sit on.
 
-**What good looks like:** I know the key source systems and their quirks. Models are star schemas with clear relationships, logic sits in the right layer, and someone else could understand my Power Query steps and measures.
+**What good looks like:** The key source systems and their quirks are well understood. Models are star schemas with clear relationships, logic sits in the right layer, and someone else could understand the Power Query steps and measures.
 
 **Core skills: source data & SQL**
 - SQL: joins, aggregations, CTEs, window functions
@@ -103,7 +103,7 @@ Each area includes a short definition, what "good" looks like in my role, the co
 
 **Definition:** Building Power BI reports that fit the audience viewing them.
 
-**What good looks like:** Every report follows my audience standard. Executives get the answer in seconds, managers and operators can see where to act, and analysts can explore.
+**What good looks like:** Every report follows the audience standard. Executives get the answer in seconds, managers and operators can see where to act, and analysts can explore.
 
 **Core skills**
 - Designing for audience type: Executive, Manager / Operator, Analyst
@@ -122,7 +122,7 @@ Each area includes a short definition, what "good" looks like in my role, the co
 
 **Definition:** Proving the numbers are right before anyone else sees them.
 
-**What good looks like:** Every change passes QA matched to its size, results reconcile to a trusted number, and I catch issues before stakeholders do.
+**What good looks like:** Every change passes QA matched to its size, results reconcile to a trusted number, and issues are caught before stakeholders see them.
 
 **Core skills**
 - Checking all six layers: source, transform, model, report, reconciliation, sense check
@@ -141,7 +141,7 @@ Each area includes a short definition, what "good" looks like in my role, the co
 
 **Definition:** Running recurring reporting reliably and on time, and publishing work to the people who need it.
 
-**What good looks like:** Monthly reports go out on schedule. I know what data I need and when, and late data triggers a clear escalation instead of a scramble.
+**What good looks like:** Monthly reports go out on schedule. The data needed, and when, is known in advance, and late data triggers a clear escalation instead of a scramble.
 
 **Core skills**
 - Planning a monthly calendar that works backward from delivery dates
@@ -160,7 +160,7 @@ Each area includes a short definition, what "good" looks like in my role, the co
 
 **Definition:** Making sure the right people understand the work, its status, and what the numbers mean.
 
-**What good looks like:** Stakeholders are never surprised. I explain findings in business terms and handle "the numbers look wrong" calmly and with evidence.
+**What good looks like:** Stakeholders are never surprised. Findings are explained in business terms, with "the numbers look wrong" handled calmly and with evidence.
 
 **Core skills**
 - Tailoring the message to executives, managers, and operational teams
@@ -177,14 +177,14 @@ Each area includes a short definition, what "good" looks like in my role, the co
 
 ## 07 · Organization
 
-**Definition:** Keeping my work visible, prioritized, and findable.
+**Definition:** Keeping work visible, prioritized, and findable.
 
-**What good looks like:** Every request is tracked, I know my priorities each week, and I can find any past query, definition, or decision quickly.
+**What good looks like:** Every request is tracked, priorities are clear each week, and any past query, definition, or decision can be found quickly.
 
 **Core skills**
 - Tracking requests from intake to delivery
 - Prioritizing across competing requests
-- Documenting as I go (definitions, decisions, handoff notes)
+- Documenting along the way (definitions, decisions, handoff notes)
 - Consistent file, workspace, and report naming
 - Maintaining this playbook through the inbox and Lessons sections
 
@@ -198,7 +198,7 @@ Each area includes a short definition, what "good" looks like in my role, the co
 
 **Definition:** Understanding the business well enough to know which numbers matter and when something looks off.
 
-**What good looks like:** I understand each team's key metrics and goals, and can sanity-check a number against how the business actually works.
+**What good looks like:** Each team's key metrics and goals are understood well enough to sanity-check a number against how the business actually works.
 
 **Core skills**
 - Knowing each stakeholder team's goals and KPIs

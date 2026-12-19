@@ -9,11 +9,11 @@
 
 ## Principles
 
-1. **I find the errors before stakeholders do.** Every error a stakeholder finds costs trust that's slow to rebuild.
+1. **Find the errors before stakeholders do.** Every error a stakeholder finds costs trust that's slow to rebuild.
 2. **Check at every layer.** An error caught at the source takes minutes to fix. The same error found in a published report takes days to untangle.
 3. **Reconcile to something trusted.** "It looks right" isn't validation. Matching a known number is.
 4. **Match the effort to the risk.** A label fix needs a glance, while a new model needs the full checklist.
-5. **Write down what I checked.** If a number is questioned later, I can show my work.
+5. **Write down what was checked.** If a number is questioned later, the work can be shown.
 6. **Every escaped error becomes a new check.** When something slips through, add a check so it can't happen the same way twice.
 
 ---
@@ -48,7 +48,7 @@ Use the size from [intake](../01-intake-scoping/).
 
 ## Layer 1 · Source checks
 
-**Question:** Is the data complete and current before I touch it?
+**Question:** Is the data complete and current before any work starts?
 
 - [ ] **Freshness:** latest date in the data matches what's expected
 - [ ] **Completeness:** row counts are in a normal range compared to prior periods
@@ -94,7 +94,7 @@ FROM sales_orders;
 
 ## Layer 2 · Transform checks (Power Query & Dataflows)
 
-**Question:** Did my transformations keep what they should and drop only what they should?
+**Question:** Did the transformations keep what they should and drop only what they should?
 
 - [ ] **Row count in = row count out**, or the difference is explained by intentional filters
 - [ ] **Merges didn't multiply rows.** A left join to a table with duplicate keys silently inflates the data.
@@ -187,7 +187,7 @@ The baseline comes from the **"Definition of correct"** question in [intake](../
 | Different systems with timing differences | Within an agreed tolerance (e.g., ±0.5%), with the gap explained |
 | Prior month's published number | **Exact**, unless a documented restatement happened |
 
-> If I can't reconcile a number and can't explain the gap, **I don't publish it**. Instead, I flag it to the stakeholder with what I know and don't know.
+> If a number can't be reconciled and the gap can't be explained, **don't publish it**. Instead, flag it to the stakeholder with what is and isn't known.
 
 ---
 
@@ -224,7 +224,7 @@ Run every cycle before sending monthly reports. See [05 Reporting and Publishing
 
 ## QA log
 
-Record what was checked. This is my evidence if a number is questioned later.
+Record what was checked. This is the evidence if a number is questioned later.
 
 ```markdown
 | Date | Deliverable | Change / cycle | Layers checked | Baseline used | Result | Issues found / notes |
@@ -236,7 +236,7 @@ Record what was checked. This is my evidence if a number is questioned later.
 
 ## When an error gets through
 
-It will happen. How I handle it matters more than the error itself.
+It will happen. How it's handled matters more than the error itself.
 
 1. **Assess quickly.** What's wrong, which reports are affected, and has anyone made a decision using it?
 2. **Notify early.** Tell affected stakeholders before they find it, even before the fix is ready.
@@ -288,4 +288,4 @@ Sorry for the trouble. I've added a check so this doesn't happen again.
 ---
 
 ## Lessons
-<!-- One line per lesson, newest first. Format: YYYY-MM-DD — what happened → what I'll do differently -->
+<!-- One line per lesson, newest first. Format: YYYY-MM-DD — what happened → what to do differently -->

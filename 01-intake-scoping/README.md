@@ -1,6 +1,6 @@
 # 01 · Intake & Scoping ★
 
-> **Purpose:** Turn every request into a clearly defined, agreed-upon deliverable before I start building.
+> **Purpose:** Turn every request into a clearly defined, agreed-upon deliverable before building starts.
 > **When to use:** Any time someone asks for a new report, metric, change, or "quick pull."
 > **Related:** [Role Expertise Map](../role-expertise-map.md) · [03 Report Design](../03-report-design/) · [04 Validation & QA](../04-validation-qa/) · [06 Communication](../06-communication/) (message templates)
 > **Last reviewed:** YYYY-MM-DD
@@ -131,8 +131,8 @@ Use this for every **new** metric. Add finalized definitions to the metric defin
 Before building, ask these in order:
 
 - [ ] Does an existing report already answer this, maybe with a filter or bookmark?
-- [ ] Does an existing semantic model contain the data and measures I need?
-- [ ] Does an existing Dataflow already produce the tables I need?
+- [ ] Does an existing semantic model contain the data and measures needed?
+- [ ] Does an existing Dataflow already produce the tables needed?
 - [ ] Is there an existing measure with the same or a similar name? If so, is it the same definition?
 - [ ] Is this a variant of a recent request from someone else? Could one deliverable serve both?
 
@@ -168,9 +168,9 @@ When several requests land at once, sort by **impact** and **urgency**:
 | **High impact** | Do now | Schedule it |
 | **Low impact** | Quick win or negotiate the date | Backlog or decline |
 
-- Recurring monthly reporting deadlines come first unless my manager says otherwise.
-- If two stakeholders both claim top priority, escalate to my manager instead of choosing silently.
-- "Everything is urgent" means I ask: *"If I can only deliver one of these this week, which one?"*
+- Recurring monthly reporting deadlines come first unless a manager says otherwise.
+- If two stakeholders both claim top priority, escalate to a manager instead of choosing silently.
+- "Everything is urgent" means asking: *"If I can only deliver one of these this week, which one?"*
 
 ---
 
@@ -203,7 +203,7 @@ Requests grow mid-build. When they do:
 Intake is complete when:
 
 - [ ] The request is logged and sized
-- [ ] I can state the decision it supports in one sentence
+- [ ] The decision it supports can be stated in one sentence
 - [ ] The audience type is identified
 - [ ] New metrics have written definitions
 - [ ] The reuse check is done
@@ -213,4 +213,4 @@ Intake is complete when:
 ---
 
 ## Lessons
-<!-- One line per lesson, newest first. Format: YYYY-MM-DD — what happened → what I'll do differently -->
+<!-- One line per lesson, newest first. Format: YYYY-MM-DD — what happened → what to do differently -->

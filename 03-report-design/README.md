@@ -12,9 +12,9 @@
 1. **Design for one audience per page.** A page that tries to serve an executive and an analyst serves neither.
 2. **Answer the main question first.** The most important number or insight goes top-left, where eyes land first.
 3. **Every visual earns its spot.** If removing a visual wouldn't change a decision, remove it.
-4. **Consistency builds trust.** Same colors, fonts, layout, and filter placement across every report I build.
+4. **Consistency builds trust.** Same colors, fonts, layout, and filter placement across every report.
 5. **Color means something.** Use one highlight color for emphasis and consistent colors for good and bad. Everything else stays neutral.
-6. **Make it self-explanatory.** Someone should understand the page without me in the room.
+6. **Make it self-explanatory.** Someone should understand the page without the report author in the room.
 
 ---
 
@@ -232,7 +232,7 @@ Run this after [04 Validation & QA](../04-validation-qa/) confirms the numbers a
 
 ## Report catalog
 
-Track every report I own. Pairs with the model register in [02](../02-data-modeling/).
+Track every report owned. Pairs with the model register in [02](../02-data-modeling/).
 
 ```markdown
 | Report | Audience type | Primary users | Semantic model | Delivery | Cadence | Last redesign |
@@ -250,4 +250,4 @@ Track every report I own. Pairs with the model register in [02](../02-data-model
 ---
 
 ## Lessons
-<!-- One line per lesson, newest first. Format: YYYY-MM-DD — what happened → what I'll do differently -->
+<!-- One line per lesson, newest first. Format: YYYY-MM-DD — what happened → what to do differently -->
