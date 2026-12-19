@@ -2,7 +2,7 @@
 
 > **Purpose:** Turn every request into a clearly defined, agreed-upon deliverable before I start building.
 > **When to use:** Any time someone asks for a new report, metric, change, or "quick pull."
-> **Related:** [Role Expertise Map](../role-expertise-map.md) · [03 Report Design](../03-report-design/) · [04 Validation & QA](../04-validation-qa/)
+> **Related:** [Role Expertise Map](../role-expertise-map.md) · [03 Report Design](../03-report-design/) · [04 Validation & QA](../04-validation-qa/) · [06 Communication](../06-communication/) (message templates)
 > **Last reviewed:** YYYY-MM-DD
 
 ---
