@@ -1,4 +1,4 @@
-# 05 · Monthly Reporting & Publishing
+# 05 · Reporting and Publishing
 
 > **Purpose:** Deliver recurring monthly reports on time and correct, with a predictable cycle that turns late data into early warnings instead of last-minute scrambles.
 > **When to use:** Planning and running each monthly cycle, setting up a new recurring report, publishing to the Power BI Service, or troubleshooting refreshes.
@@ -184,7 +184,7 @@ Hi [Name/team] — the [month] [report] is ready: [link]
 
 ## Report runbook template
 
-Create one runbook per recurring report, stored as `05-monthly-reporting/runbook-[report-name].md`. A good runbook lets someone else run the report if you're out.
+Create one runbook per recurring report, stored as `05-reporting-and-publishing/runbook-[report-name].md`. A good runbook lets someone else run the report if you're out.
 
 ```markdown
 # Runbook: [Report name]

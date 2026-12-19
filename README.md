@@ -25,7 +25,7 @@ The sections follow the workflow from request to delivery, plus two foundations 
 
 ```mermaid
 flowchart LR
-    A["01 Intake<br/>& Scoping ★"] --> B["02 Data<br/>Modeling"] --> C["03 Report<br/>Design ★"] --> D["04 Validation<br/>& QA ★"] --> E["05 Monthly<br/>Reporting"]
+    A["01 Intake<br/>& Scoping ★"] --> B["02 Data<br/>Modeling"] --> C["03 Report<br/>Design ★"] --> D["04 Validation<br/>& QA ★"] --> E["05 Reporting<br/>and Publishing"]
     F["06 Communication · 07 Organization"]
 ```
 
@@ -36,7 +36,7 @@ flowchart LR
 | [02 Data Modeling](02-data-modeling/) | Source data, Power Query, Dataflows, semantic models, DAX | ✅ Drafted |
 | [03 Report Design](03-report-design/) ★ | Audience standard and visual design rules for Power BI | ✅ Drafted |
 | [04 Validation & QA](04-validation-qa/) ★ | Layered checks, reconciliation, and handling errors | ✅ Drafted |
-| [05 Reporting and Publighing](05-reporting-and-publishing/) | Monthly calendar, data readiness, runbooks | ⬜ To do |
+| [05 Reporting and Publishing](05-reporting-and-publishing/) | Monthly cycle, data readiness, refresh, publishing, runbooks | ✅ Drafted |
 | [06 Communication](06-communication/) | Stakeholder updates, presenting, handling pushback | ⬜ To do |
 | [07 Organization](07-organization/) | Tracking work, prioritizing, documenting | ⬜ To do |
 | [templates/](templates/) | Reusable templates pulled out of the sections | ⬜ As needed |
@@ -52,7 +52,7 @@ flowchart LR
 | Deciding where logic belongs, or setting up a model | [02 Data Modeling](02-data-modeling/) |
 | Designing a report or page | [03 Report Design](03-report-design/) |
 | About to publish anything | [04 Validation & QA](04-validation-qa/), then the [03 design checklist](03-report-design/) |
-| Starting the monthly cycle | [05 Monthly Reporting](05-monthly-reporting/) and the [04 monthly QA checklist](04-validation-qa/) |
+| Starting the monthly cycle | [05 Reporting and Publishing](05-reporting-and-publishing/) and the [04 monthly QA checklist](04-validation-qa/) |
 | An error is found after publishing | [04 → When an error gets through](04-validation-qa/) |
 | Planning what to learn next | [Role Expertise Map](role-expertise-map.md) |
 

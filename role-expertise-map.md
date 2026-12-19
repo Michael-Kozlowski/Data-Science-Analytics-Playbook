@@ -17,7 +17,7 @@ flowchart TB
         A["01 Intake & Scoping ★"] --> B["02 Data Modeling<br/>(incl. Source Data & SQL)"]
         B --> C["03 Report Design ★"]
         C --> D["04 Validation & QA ★"]
-        D --> E["05 Monthly Reporting<br/>& Publishing"]
+        D --> E["05 Reporting<br/>and Publishing"]
         D -. "issues found" .-> B
     end
 
@@ -137,7 +137,7 @@ Each area includes a short definition, what "good" looks like in my role, the co
 
 ---
 
-## 05 · Monthly Reporting & Publishing
+## 05 · Reporting and Publishing
 
 **Definition:** Running recurring reporting reliably and on time, and publishing work to the people who need it.
 
@@ -220,7 +220,7 @@ Each area includes a short definition, what "good" looks like in my role, the co
 | 02 Data Modeling: Power Query, Dataflows, DAX | | | |
 | 03 Report Design ★ | | | |
 | 04 Validation & QA ★ | | | |
-| 05 Monthly Reporting & Publishing | | | |
+| 05 Reporting and Publishing | | | |
 | 06 Communication | | | |
 | 07 Organization | | | |
 | Foundation: Business & Domain Knowledge | | | |
